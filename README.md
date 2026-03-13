@@ -26,7 +26,7 @@ Website sederhana ini dibuat untuk menampilkan informasi mengenai dunia One Piec
 
 ## Live Demo
 
-* **[Lihat Demo](https://github.com/AzkaRP/Web-Sederhanas)**
+* **[Lihat Demo](https://github.com/AzkaRP/Web-Sederhana)**
 
 ## Hubungi Saya
 
