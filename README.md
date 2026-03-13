@@ -26,17 +26,16 @@ Website sederhana ini dibuat untuk menampilkan informasi mengenai dunia One Piec
 
 ## Live Demo
 
-* **[Lihat Demo](https://www.dicoding.com/users/lilacwhisperss/academies)** (Link Profil Dicoding)
+* **[Lihat Demo](https://github.com/AzkaRP/Web-Sederhanas)**
 
 ## Hubungi Saya
 
 Jika Anda ingin berdiskusi atau melihat karya saya yang lain, silakan kunjungi:
 
-* **Profil Dicoding**: [lilacwhisperss](https://www.dicoding.com/users/lilacwhisperss/academies)
-*   **Instagram**: [@maulanersxyt](https://instagram.com/maulanersxyt)
-*   **Instagram**: [@ulsstudio](https://instagram.com/ulsstudio)
-*   **LinkedIn**: [Maulana Dwi Prasetya](https://linkedin.com/in/maulanadwiprasetya)
-*   **GitHub**: [github.com/maulaners](https://github.com/maulaners)
+*   **Dicoding**: [lilacwhisperss](https://www.dicoding.com/users/lilacwhisperss/academies)
+*   **Instagram**: [@azkaradhityapratama](https://instagram.com/azkaradhityapratama)
+*   **LinkedIn**: [Azka Radhitya Pratama](https://linkedin.com/in/azkaradhityapratama)
+*   **GitHub**: [github.com/AzkaRP](https://github.com/AzkaRP)
 
 ---
 &copy; 2026 Azka Radhitya Pratama.
